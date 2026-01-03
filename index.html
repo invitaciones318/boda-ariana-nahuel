@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Invitación Ariana y Nahuel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Prata&family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            /* CAMBIO CLAVE: Cambiamos 'cover' por '100% 100%' para que la foto no tenga zoom */
+            background: url("assets/img/fondo7.jpg") no-repeat center center;
+            background-size: 100% 100%; 
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            color: #fff;
+            font-family: 'Open Sans', sans-serif;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Capa sutil para que el texto sea legible sin tapar las hojas */
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.15); /* Muy suave para que luzca la foto */
+            z-index: 0;
+        }
+
+        .welcome-card {
+            position: relative;
+            z-index: 1;
+            background: rgba(255, 255, 255, 0.12); /* Vidrio más transparente */
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 40px 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            width: 85%;
+            max-width: 400px;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 55px;
+            margin: 0 0 10px 0;
+            color: #fff;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.4);
+        }
+
+        p {
+            font-family: 'Prata', serif;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 13px;
+            margin-bottom: 35px;
+            color: #368284;
+        }
+
+        /* Botón con el estilo del index (Azul Acero y Brillo) */
+        .btn-entrar {
+            background: transparent !important;
+            color: #fff !important;
+            border: 1px solid #b0c4de !important;
+            padding: 14px 40px !important;
+            border-radius: 50px !important;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px !important;
+            text-decoration: none;
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        /* Efecto Brillo animado */
+        .btn-entrar::after {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 20%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.4);
+            transform: rotate(30deg);
+            animation: shine 4s infinite;
+        }
+
+        @keyframes shine {
+            0% { left: -60%; }
+            20% { left: 120%; }
+            100% { left: 120%; }
+        }
+
+        .btn-entrar:hover {
+            background: #b0c4de !important;
+            color: #1a1a1a !important;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="welcome-card">
+        <h1>Ariana & Nahuel</h1>
+        <p>Nuestra Boda</p>
+        
+        <button class="btn-entrar" onclick="location.href='invitacion.html'">
+            Entrar
+        </button>
+    </div>
+
+</body>
+</html>
